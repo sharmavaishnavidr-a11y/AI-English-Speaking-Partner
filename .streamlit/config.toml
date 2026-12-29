@@ -1,0 +1,78 @@
+# Dual light/dark theme for English.ai
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.875rem"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["30px", "24px", "20px", "16px", "14px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+borderColor = "#E2E8F0"
+codeTextColor = "#0F172A"
+grayColor = "#64748B"
+blueColor = "#1D4ED8"
+greenColor = "#15803D"
+redColor = "#B91C1C"
+yellowColor = "#A16207"
+orangeColor = "#C2410C"
+violetColor = "#6D28D9"
+chartCategoricalColors = ["#1D4ED8", "#0F766E", "#6D28D9", "#C2410C", "#15803D", "#64748B"]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+
+[theme.dark]
+primaryColor = "#2563EB"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+linkColor = "#60A5FA"
+borderColor = "#1F2937"
+codeTextColor = "#F8FAFC"
+grayColor = "#94A3B8"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#60A5FA", "#2DD4BF", "#A78BFA", "#FB923C", "#4ADE80", "#94A3B8"]
+dataframeBorderColor = "#1F2937"
+dataframeHeaderBackgroundColor = "#111827"
+dataframeHeaderTextColor = "#F8FAFC"
+
+[theme.light.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+primaryColor = "#1D4ED8"
+linkColor = "#1D4ED8"
+paddingTop = "1rem"
+
+[theme.dark.sidebar]
+backgroundColor = "#070C18"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+borderColor = "#1F2937"
+primaryColor = "#2563EB"
+linkColor = "#60A5FA"
+paddingTop = "1rem"

@@ -1,0 +1,6 @@
+streamlit>=1.57.0
+google-genai>=3.8.0
+SpeechRecognition>=3.10.0
+gTTS>=2.5.0
+pydantic>=2.0.0
+pandas>=2.0.0
